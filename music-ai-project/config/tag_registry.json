@@ -1,0 +1,24 @@
+{
+  "global_categories": {
+    "COMPOSER": ["BACH", "MOZART", "BEETHOVEN"],
+    "GENRE": ["BAROQUE", "CLASSICAL", "ROMANTIC"],
+    "FORM": ["FUGUE", "SONATA", "CHORALE"],
+    "ERA": ["BAROQUE", "CLASSICAL", "ROMANTIC", "MODERN"],
+    "INSTRUMENTATION": ["PIANO", "VIOLIN", "CELLO", "FLUTE", "ORGAN"]
+  },
+  "span_categories": {
+    "TECHNIQUE": ["FUGUE", "INVERSION", "SEQUENCE"],
+    "SECTION": ["EXPOSITION", "DEVELOPMENT", "RECAPITULATION", "CODA"],
+    "HARMONY": ["MODULATION", "CADENCE", "SEQUENCE"],
+    "MOTIF": ["SUBJECT_ENTRY", "COUNTERSUBJECT", "EPISODE"],
+    "RHYTHM": ["SYNCOPATION", "HEMIOLA", "OSTINATO"]
+  },
+  "transform_tokens": [
+    "MAJOR_TO_MINOR",
+    "MINOR_TO_MAJOR",
+    "INVERSION",
+    "FUGUEIFY",
+    "STYLE_TRANSFER:BACH",
+    "GENREIFY:BAROQUE"
+  ]
+}

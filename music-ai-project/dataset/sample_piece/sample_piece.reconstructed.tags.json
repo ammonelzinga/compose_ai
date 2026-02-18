@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "piece_id": "sample_piece_reconstructed",
+  "global": {
+    "COMPOSER": "BACH",
+    "GENRE": "BAROQUE",
+    "FORM": "FUGUE",
+    "ERA": "BAROQUE",
+    "KEY": "C_MINOR",
+    "TIME_SIGNATURE": "4_4",
+    "INSTRUMENTATION": [
+      "PIANO"
+    ]
+  },
+  "spans": [
+    {
+      "id": "95d8761e-4756-4bd6-865b-8b1a3c3f2f34",
+      "category": "SECTION",
+      "name": "EXPOSITION",
+      "start": {
+        "measure": 1,
+        "beat": 1.0,
+        "voice": 1
+      },
+      "end": {
+        "measure": 2,
+        "beat": 4.0,
+        "voice": 1
+      },
+      "children": [
+        {
+          "id": "bcf08e25-4259-4c58-8080-3e7eaf54cadc",
+          "category": "TECHNIQUE",
+          "name": "FUGUE",
+          "start": {
+            "measure": 1,
+            "beat": 1.0,
+            "voice": 1
+          },
+          "end": {
+            "measure": 1,
+            "beat": 4.0,
+            "voice": 1
+          },
+          "children": [
+            {
+              "id": "d2a9b6f2-ecd8-4c03-b1a5-698e40efb056",
+              "category": "MOTIF",
+              "name": "SUBJECT_ENTRY",
+              "start": {
+                "measure": 1,
+                "beat": 1.0,
+                "voice": 1
+              },
+              "end": {
+                "measure": 1,
+                "beat": 2.0,
+                "voice": 1
+              },
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

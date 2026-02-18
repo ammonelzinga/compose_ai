@@ -1,0 +1,43 @@
+experiment:
+  name: music_ai_research
+  seed: 42
+
+data:
+  dataset_dir: ../dataset
+  vocab_path: ./vocab.json
+  context_length: 1024
+
+model:
+  d_model: 512
+  num_layers: 16
+  num_heads: 8
+  ffw_dim: 2048
+  dropout: 0.1
+  context_length: 4096
+  voice_embed_dim: 24
+  measure_embed_dim: 32
+  span_depth_embed_dim: 16
+  max_voice: 16
+  max_measure: 2048
+  max_span_depth: 32
+
+training:
+  batch_size: 2
+  num_epochs: 3
+  learning_rate: 0.0003
+  weight_decay: 0.01
+  grad_clip: 1.0
+  log_every: 10
+  save_every: 1
+  out_dir: ./checkpoints
+
+curriculum:
+  phase_1: core_syntax
+  phase_2: global_conditioning
+  phase_3: span_conditioning
+  phase_4: hybrid_finetune
+
+loss:
+  next_token: true
+  span_boundary_aux: true
+  span_boundary_weight: 0.2
